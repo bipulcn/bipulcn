@@ -1,51 +1,68 @@
-###
-
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
+  <h1>Hi there, I'm Bipul Chandra Dev Nath 👋</h1>
+  <h3>Senior Full-Stack Developer • Systems Architect • Applied AI & Mobile Engineer</h3>
+  <p>Architecting scalable web platforms, cross-platform mobile apps, and AI-powered systems from Dhaka, Bangladesh 🇧🇩</p>
+
+  <p>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Visitor Count" />
+    <a href="https://bdmeditech.com"><img src="https://img.shields.io/badge/Founder-BD_Meditech-0ea5e9?style=flat-square" alt="BD Meditech" /></a>
+    <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Contact-Email-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 </div>
 
-###
+---
 
-<h1 align="center">hey there 👋</h1>
+### 👨‍💻 About Me
 
-###
+I am a **Senior Full-Stack Developer, Systems Architect, and Technical Educator** with over **15 years of experience** building production web platforms, cross-platform mobile applications, and applied AI solutions.
 
-<h3 align="left">👩‍💻  About Me</h3>
+- 🎓 **Education:** M.Eng. in ICT (**BUET**), M.Sc. in Mathematics (**National University**).
+- 🏗️ **Currently Building:** End-to-end **Cable Manufacturing Design, Simulation & MES Platform** (Next.js, Laravel, HTML5 Canvas, MySQL).
+- 🔬 **Research Background:** Former Senior Developer & Core Researcher at **esrdLab, CSE, BUET** (2015–2025), developing grant-funded healthcare AI and university e-learning systems.
+- 🎮 **Roots:** Started in 2010 building iOS/Android mobile games (Objective-C, Cocos2D, Unity3D, Box2D, AS3).
+- 📚 **Outside Code:** Studying Sanskrit & classical Indian philosophy, learning Japanese, practicing Indian classical ragas, and mentoring upcoming developers.
 
-###
+---
 
-<p align="left">I'm Bipul Chandra Dev Nath from Bangladesh<br><br>- 🔭 I’m working as  full-stack web developer<br>- 📚 I'm currently learning app development<br>- ⚡ In my free time I read</p>
+### 🚀 Featured Projects
 
-###
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Cable Design & MES Platform** | Real-time 2D cross-section rendering, conductor resistance/lay-factor calculations, IEC/ASTM/BS/UL standards, automated BOM costing & production tracking. | `Next.js` `Laravel` `MySQL` `HTML5 Canvas` |
+| **NCDMS RIC (Healthcare AI)** | AI-enabled chronic disease screening web & mobile app predicting cardiovascular, diabetes, nephrology conditions & knee osteoarthritis from X-rays. | `Laravel` `Flutter` `Python` `TensorFlow` `PyTorch` |
+| **MantraKosh** *(Play Store)* | Offline-first Sanskrit shlokas & mantras app with Bengali/English translations, pronunciations, and word-by-word meanings. | `Flutter` `SQFlite` `Laravel API` |
+| **SQL-LES (`dbles.esrdlab.org`)** | SQL Learning & Evaluation System actively used by North South University (NSU) for database coursework & exams. | `Laravel` `MySQL` `JavaScript` |
+| **DWLHub & Dokan** | Specialized e-commerce platforms for interior design/construction materials and hyperlocal commerce. | `Laravel` `Vue.js` `Tailwind CSS` `OCI` |
 
-<h3 align="left">🛠 Language and tools</h3>
+---
 
-###
+### 🛠️ Languages, Frameworks & Infrastructure
+
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,py,js,sass,react,flask,cs" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,react,vue,tailwind,html,css" alt="Web Stack" />
 </p>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,mongodb,flutter,dart,unity,tensorflow,nodejs" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=py,flask,tensorflow,pytorch,flutter,dart,unity,cs" alt="AI & Mobile" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,linux,nginx,git,docker" alt="Data & DevOps" />
 </p>
 
-###
+- **Backend & APIs:** PHP (Laravel, CodeIgniter), Python (Flask, Django, FastAPI), Node.js, REST APIs
+- **Frontend:** Next.js, React, Vue.js, AngularJS, Tailwind CSS, SCSS, HTML5 Canvas, Three.js
+- **Mobile & Games:** Flutter/Dart, Unity3D (C#), Xcode, Cocos2D, Box2D, ActionScript 3
+- **AI / ML & NLP:** TensorFlow, PyTorch, fastai, scikit-learn, spaCy, NLTK, Pandas, Ollama (Local LLMs)
+- **Databases & Cloud:** MySQL, PostgreSQL, MongoDB, SQLite/SQFlite, Redis, Oracle Cloud (OCI), Linux, Nginx/Apache
 
-<h3 align="left">🔥   My Stats :</h3>
+---
 
-###
+### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&locale=en&mode=daily&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
 </div>
 
-###
-
-As a versatile full-stack web developer, I bring deep expertise in PHP (Laravel, CodeIgniter, raw PHP), MySQL, SCSS, AngularJS, and jQuery, building robust, scalable, and user-friendly web applications. I am also skilled in Django and Flask for Python-based solutions, as well as the MERN stack for modern JavaScript development. My experience spans both front-end and back-end development, ensuring seamless integration and high performance across the entire technology stack.
-
-Beyond web development, I am a passionate game and mobile app developer, having delivered multiple games for iPhone and Android platforms. I develop apps for smartphones using Flutter and have hands-on experience with Xcode, ActionScript 3 (AS3), and Unity3D with C#, enabling me to create engaging, cross-platform experiences. My diverse background allows me to quickly adapt to new technologies and deliver high-quality results, whether it’s a dynamic website, a powerful backend, or an interactive mobile game.
-
-###
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+</div>
