@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bipul Chandra Dev Nath — Systems Architect & Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header / Nav */
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 64px;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 5rem 0 3.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.125rem;
+      max-width: 680px;
+      margin-bottom: 2rem;
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0f172a;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Sections */
+    section {
+      padding: 3.5rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    section h2 {
+      font-size: 1.65rem;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+
+    /* About Grid */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .stat-card h3 {
+      font-size: 1rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .project-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .tag {
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .skill-group ul {
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .skill-group li {
+      padding: 0.25rem 0;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding: 3.5rem 0 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Bipul Chandra Dev Nath</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <span class="badge">15+ Years of Experience • Dhaka, Bangladesh</span>
+      <h1>Senior Full-Stack Developer, Systems Architect & Applied AI Engineer</h1>
+      <p>
+        I design and build scalable web platforms, cross-platform mobile apps, and AI-enabled healthcare & industrial systems. M.Eng. in ICT from BUET and founder of BD Meditech.
+      </p>
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">View Selected Work</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>Background & Expertise</h2>
+      <div class="about-grid">
+        <div class="stat-card">
+          <h3>Systems Architecture</h3>
+          <p>Over 15 years architecting lightweight, self-hosted Laravel, Next.js, Vue.js, and Linux/OCI cloud solutions built for performance and maintainability.</p>
+        </div>
+        <div class="stat-card">
+          <h3>Research & Education</h3>
+          <p>Former Senior Developer & Core Researcher at esrdLab, CSE, BUET (2015–2025). M.Eng. in ICT (BUET) & M.Sc. in Mathematics. Mentor to full-stack developers.</p>
+        </div>
+        <div class="stat-card">
+          <h3>Mobile & Applied AI</h3>
+          <p>Published Flutter & legacy iOS/Android game developer experienced in TensorFlow, PyTorch, fastai, and local LLM workflows via Ollama.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div>
+            <h3>Cable Manufacturing Design & MES</h3>
+            <p>End-to-end engineering simulation, real-time 2D cross-section rendering, IEC/ASTM/BS/UL standards validation, automated BOM costing, and production tracking.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">Laravel</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">HTML5 Canvas</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>NCDMS RIC — Healthcare AI</h3>
+            <p>AI-enabled chronic disease screening web platform and companion mobile app predicting cardiovascular, diabetes, nephrology conditions, and knee osteoarthritis from X-rays.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Flutter</span>
+            <span class="tag">PyTorch</span>
+            <span class="tag">TensorFlow</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>MantraKosh (Google Play)</h3>
+            <p>Offline-first Sanskrit shlokas and mantras mobile app featuring Bengali and English translations, pronunciations, word-by-word meanings, and reading progress sync.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">SQFlite</span>
+            <span class="tag">Laravel API</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>SQL-LES (dbles.esrdlab.org)</h3>
+            <p>SQL Learning and Evaluation System migrated from CodeIgniter to Laravel, actively serving North South University (NSU) faculty and students for database coursework and exams.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>DWLHub & Dokan E-Commerce</h3>
+            <p>Specialized commercial web platforms built for interior design/construction materials and hyperlocal retail, deployed on Oracle Cloud Infrastructure.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Laravel</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">OCI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <h3>Mobile Games & Early Apps</h3>
+            <p>Independent cross-platform games and interactive apps built for iOS and Android starting in 2010 using Cocos2D, Box2D, Unity3D, and Objective-C.</p>
+          </div>
+          <div class="tags">
+            <span class="tag">Unity3D</span>
+            <span class="tag">C#</span>
+            <span class="tag">Objective-C</span>
+            <span class="tag">Cocos2D</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul>
+            <li>PHP (Laravel, CodeIgniter)</li>
+            <li>Python (Flask, Django)</li>
+            <li>Node.js & REST APIs</li>
+            <li>MySQL, PostgreSQL, MongoDB</li>
+            <li>SQLite / SQFlite & Redis</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul>
+            <li>Next.js & React</li>
+            <li>Vue.js & AngularJS</li>
+            <li>Tailwind CSS & SCSS</li>
+            <li>HTML5 Canvas & Three.js</li>
+            <li>TypeScript / JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Mobile & AI</h3>
+          <ul>
+            <li>Flutter & Dart</li>
+            <li>Unity3D (C#) & Xcode</li>
+            <li>TensorFlow, PyTorch, fastai</li>
+            <li>spaCy, NLTK, Pandas</li>
+            <li>Ollama (Local LLMs)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Infrastructure</h3>
+          <ul>
+            <li>Linux (Ubuntu / WSL)</li>
+            <li>Oracle Cloud (OCI)</li>
+            <li>DigitalOcean & Linode</li>
+            <li>Nginx & Apache</li>
+            <li>Git & CI/CD Workflows</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p style="color: var(--muted); max-width: 600px;">
+        Available for technical leadership, systems architecture consulting, and full-stack product engineering.
+      </p>
+      <div class="cta-group" style="margin-top: 1.25rem;">
+        <a href="mailto:YOUR_EMAIL@example.com" class="btn btn-primary">Email Me</a>
+        <a href="https://bdmeditech.com" class="btn btn-secondary" target="_blank" rel="noopener">BD Meditech</a>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME" class="btn btn-secondary" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2027 Bipul Chandra Dev Nath. Built with clean HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
