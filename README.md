@@ -6,7 +6,7 @@
   <p>
     <img src="https://visitor-badge.laobi.icu/badge?page_id=bipulcn.bipulcn" alt="Visitor Count" />
     <a href="https://bdmeditech.com"><img src="https://img.shields.io/badge/Founder-BD_Meditech-0ea5e9?style=flat-square" alt="BD Meditech" /></a>
-    <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Contact-Email-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:bipulcn@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
