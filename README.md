@@ -1,40 +1,68 @@
-# Hi, I'm Bipul Chandra Dev Nath
+<div align="center">
+  <h1>Hi there, I'm Bipul Chandra Dev Nath 👋</h1>
+  <h3>Senior Full-Stack Developer • Systems Architect • Applied AI & Mobile Engineer</h3>
+  <p>Architecting scalable web platforms, cross-platform mobile apps, and AI-powered systems from Dhaka, Bangladesh 🇧🇩</p>
 
-**Senior Full-Stack Developer · Software Architect · Applied AI & Mobile Engineer**
+  <p>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=YOUR_GITHUB_USERNAME.YOUR_GITHUB_USERNAME" alt="Visitor Count" />
+    <a href="https://bdmeditech.com"><img src="https://img.shields.io/badge/Founder-BD_Meditech-0ea5e9?style=flat-square" alt="BD Meditech" /></a>
+    <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Contact-Email-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+</div>
 
-I build practical software—from web platforms and cross-platform mobile apps to research-driven healthcare tools. I’m based in Bangladesh and work across product development, system design, and technical mentoring.
+---
 
-[![Website](https://img.shields.io/badge/Website-bdmeditech.com-2563eb?style=flat-square)](https://www.bdmeditech.com)
+### 👨‍💻 About Me
 
-## About me
+I am a **Senior Full-Stack Developer, Systems Architect, and Technical Educator** with over **15 years of experience** building production web platforms, cross-platform mobile applications, and applied AI solutions.
 
-- **15+ years in software development**, spanning web, mobile, games, and applied AI.
-- **Founder at BD Meditech**, currently building a cable design, simulation, and manufacturing execution platform.
-- Former Senior Developer and Core Researcher at **esrdLab, CSE, BUET** (2015–2025), contributing to healthcare and e-learning systems.
-- **Education:** M.Eng. in ICT from BUET; M.Sc. in Mathematics from National University.
-- Outside work: Sanskrit and classical Indian philosophy, Japanese, Indian classical music, and mentoring developers.
+- 🎓 **Education:** M.Eng. in ICT (**BUET**), M.Sc. in Mathematics (**National University**).
+- 🏗️ **Currently Building:** End-to-end **Cable Manufacturing Design, Simulation & MES Platform** (Next.js, Laravel, HTML5 Canvas, MySQL).
+- 🔬 **Research Background:** Former Senior Developer & Core Researcher at **esrdLab, CSE, BUET** (2015–2025), developing grant-funded healthcare AI and university e-learning systems.
+- 🎮 **Roots:** Started in 2010 building iOS/Android mobile games (Objective-C, Cocos2D, Unity3D, Box2D, AS3).
+- 📚 **Outside Code:** Studying Sanskrit & classical Indian philosophy, learning Japanese, practicing Indian classical ragas, and mentoring upcoming developers.
 
-## Selected work
+---
 
-| Project | What it does | Technologies |
-| --- | --- | --- |
-| Cable Design & MES Platform | Cable cross-section design, engineering calculations, standards-based specifications, costing, and production tracking. | Next.js, Laravel, MySQL, HTML5 Canvas |
-| NCDMS RIC | Web and mobile tools for chronic disease screening, including AI-assisted risk prediction and X-ray analysis. | Laravel, Flutter, Python, TensorFlow, PyTorch |
-| MantraKosh | Offline-first Sanskrit verses and mantras with Bengali and English translations, pronunciation, and word-by-word meanings. | Flutter, SQLite, Laravel API |
-| SQL-LES | SQL learning and evaluation platform used for database coursework and exams. | Laravel, MySQL, JavaScript |
-| DWLHub & Dokan | E-commerce products for interior and construction materials and local commerce. | Laravel, Vue.js, Tailwind CSS, OCI |
+### 🚀 Featured Projects
 
-## Technologies
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Cable Design & MES Platform** | Real-time 2D cross-section rendering, conductor resistance/lay-factor calculations, IEC/ASTM/BS/UL standards, automated BOM costing & production tracking. | `Next.js` `Laravel` `MySQL` `HTML5 Canvas` |
+| **NCDMS RIC (Healthcare AI)** | AI-enabled chronic disease screening web & mobile app predicting cardiovascular, diabetes, nephrology conditions & knee osteoarthritis from X-rays. | `Laravel` `Flutter` `Python` `TensorFlow` `PyTorch` |
+| **MantraKosh** *(Play Store)* | Offline-first Sanskrit shlokas & mantras app with Bengali/English translations, pronunciations, and word-by-word meanings. | `Flutter` `SQFlite` `Laravel API` |
+| **SQL-LES (`dbles.esrdlab.org`)** | SQL Learning & Evaluation System actively used by North South University (NSU) for database coursework & exams. | `Laravel` `MySQL` `JavaScript` |
+| **DWLHub & Dokan** | Specialized e-commerce platforms for interior design/construction materials and hyperlocal commerce. | `Laravel` `Vue.js` `Tailwind CSS` `OCI` |
 
-- **Languages:** PHP, JavaScript, TypeScript, Python, Dart, C#, Java, Objective-C
-- **Web:** Laravel, CodeIgniter, Next.js, React, Vue.js, AngularJS, Flask, Django, FastAPI
-- **Mobile & games:** Flutter, Unity, Cocos2D, Box2D
-- **AI & data:** TensorFlow, PyTorch, fastai, scikit-learn, spaCy, NLTK, Pandas
-- **Databases & infrastructure:** MySQL, PostgreSQL, MongoDB, SQLite, Redis, Linux, Nginx, Docker, Oracle Cloud
+---
 
-## GitHub
+### 🛠️ Languages, Frameworks & Infrastructure
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,nextjs,react,vue,tailwind,html,css" alt="Web Stack" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,flask,tensorflow,pytorch,flutter,dart,unity,cs" alt="AI & Mobile" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,linux,nginx,git,docker" alt="Data & DevOps" />
+</p>
+
+- **Backend & APIs:** PHP (Laravel, CodeIgniter), Python (Flask, Django, FastAPI), Node.js, REST APIs
+- **Frontend:** Next.js, React, Vue.js, AngularJS, Tailwind CSS, SCSS, HTML5 Canvas, Three.js
+- **Mobile & Games:** Flutter/Dart, Unity3D (C#), Xcode, Cocos2D, Box2D, ActionScript 3
+- **AI / ML & NLP:** TensorFlow, PyTorch, fastai, scikit-learn, spaCy, NLTK, Pandas, Ollama (Local LLMs)
+- **Databases & Cloud:** MySQL, PostgreSQL, MongoDB, SQLite/SQFlite, Redis, Oracle Cloud (OCI), Linux, Nginx/Apache
+
+---
+
+### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bipulcn&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="Bipul's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bipulcn&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&locale=en&mode=daily&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
 </div>
